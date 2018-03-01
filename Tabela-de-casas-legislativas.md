@@ -24,7 +24,7 @@
 | [Assembleia Legislativa de Rondônia][alro]            |         |                    | :x:                |
 | Assembleia Legislativa de Roraima                     |         |                    | :x:                |
 | Assembleia Legislativa de Santa Catarina              |         |                    | :x:                |
-| Assembleia Legislativa de São Paulo                   | HTML    | :heavy_check_mark: | :x:                |
+| [Assembleia Legislativa de São Paulo][alsp]           | HTML    | :heavy_check_mark: | :x:                |
 | [Assembleia Legislativa de Sergipe][alse]             | PDF     | :x:                | :x:                |
 | [Assembleia Legislativa do Tocantins][alto]           | PDF     | :heavy_check_mark: | :x:                |
 
@@ -41,5 +41,6 @@
 [aleppe]: http://www.alep.pr.gov.br/transparencia/fiscalize/verbas-de-ressarcimento/
 [alrs]: http://ww1.al.rs.gov.br/adaovillaverde/Transpar%C3%AAncia/Gastos.aspx
 [alro]: http://www.transparencia.al.ro.leg.br/VerbaIndenizatoria/
+[alsp]: https://www.al.sp.gov.br/deputados/prestacao-de-contas/
 [alse]: http://www.al.se.gov.br/ressarcimento-dos-deputados/
 [alto]: http://www.al.to.leg.br/transparencia/verbaIndenizatoria
