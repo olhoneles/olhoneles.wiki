@@ -1,30 +1,45 @@
-| Casa legislativa                                    | Formato | Fornecedor | Já temos o coletor |
-| ----------------------------------------------------|---------|-----| ------------------ |
-| Assembleia Legislativa do Acre                      | | |
-| Assembleia Legislativa de Alagoas                   | | |
-| Assembleia Legislativa do Amapá                     | | |
-| Assembleia Legislativa do Amazonas                  | | |
-| [Assembleia Legislativa da Bahia](http://www.al.ba.gov.br/deputados/Prestacao-de-Contas.php) | HTML | Não | |
-| Assembleia Legislativa do Ceará                     | | |
-| Câmara Legislativa do Distrito Federal              | | |
-| Assembleia Legislativa do Espírito Santo            | | |
-| Assembleia Legislativa de Goias                     | | |
-| Assembleia Legislativa do Maranhão                  | | |
-| Assembleia Legislativa de Mato Grosso               | | |
-| Assembleia Legislativa de Mato Grosso do Sul        | | |
-| Assembleia Legislativa de Minas Gerais              | | |
-| Assembleia Legislativa do Pará                      | | |
-| Assembleia Legislativa da Paraíba                   | | |
-| Assembleia Legislativa do Paraná                    | | |
-| Assembleia Legislativa de Pernambuco                | | |
-| Assembleia Legislativa do Piauí                     | | |
-| Assembleia Legislativa do Estado do Rio de Janeiro  | | |
-| Assembleia Legislativa do Rio Grande do Norte       | | |
-| Assembleia Legislativa do Rio Grande do Sul         | | |
-| Assembleia Legislativa de Rondônia                  | | |
-| Assembleia Legislativa de Roraima                   | | |
-| Assembleia Legislativa de Santa Catarina            | | |
-| Assembleia Legislativa de São Paulo                 | | |
-| Assembleia Legislativa de Sergipe                   | | |
-| Assembleia Legislativa do Tocantins                 | | |
-|                                                     | | |   
+| Casa legislativa                                      | Formato | Fornecedor         | Já temos o coletor |
+| ----------------------------------------------------- | ------- | ------------------ | ------------------ |
+| Assembleia Legislativa do Acre                        |         |                    | :x:                |
+| Assembleia Legislativa de Alagoas                     |         |                    | :x:                |
+| [Assembleia Legislativa do Amapá][alpa]               | HTML    | :heavy_check_mark: | :x:                |
+| [Assembleia Legislativa do Amazonas][aleam]           | PDF     | :heavy_check_mark: | :x:                |
+| [Assembleia Legislativa da Bahia][alba]               | HTML    | :x:                | :x:                |
+| [Assembleia Legislativa do Ceará][alce]               | PDF     | :x:                | :x:                |
+| [Câmara Legislativa do Distrito Federal][cldf]        | PDF     | :x:                | :x:                |
+| [Assembleia Legislativa do Espírito Santo][ales]      | HTML    | :x:                | :x:                |
+| [Assembleia Legislativa de Goias][algo]               | HTML    | :heavy_check_mark: | :heavy_check_mark: |
+| Assembleia Legislativa do Maranhão                    |         |                    | :x:                |
+| Assembleia Legislativa de Mato Grosso                 |         |                    | :x:                |
+| [Assembleia Legislativa de Mato Grosso do Sul][alms]  |         |                    | :x:                |
+| Assembleia Legislativa de Minas Gerais                | HTML    | :heavy_check_mark: | :heavy_check_mark: |
+| Assembleia Legislativa do Pará                        |         |                    | :x:                |
+| Assembleia Legislativa da Paraíba                     |         |                    | :x:                |
+| [Assembleia Legislativa do Paraná][aleppe]            | PDF     | :x:                | :x:                |
+| Assembleia Legislativa de Pernambuco                  | HTML    | :heavy_check_mark: | :heavy_check_mark: |
+| [Assembleia Legislativa do Piauí][alepi]              | PDF     | :x:                | :x:                |
+| Assembleia Legislativa do Estado do Rio de Janeiro    |         |                    | :x:                |
+| [Assembleia Legislativa do Rio Grande do Norte][alrn] | PDF     | :heavy_check_mark: | :x:                |
+| [Assembleia Legislativa do Rio Grande do Sul][alrs]   | HTML    | :x:                | :x:                |
+| [Assembleia Legislativa de Rondônia][alro]            |         |                    | :x:                |
+| Assembleia Legislativa de Roraima                     |         |                    | :x:                |
+| Assembleia Legislativa de Santa Catarina              |         |                    | :x:                |
+| Assembleia Legislativa de São Paulo                   | HTML    | :heavy_check_mark: | :x:                |
+| [Assembleia Legislativa de Sergipe][alse]             | PDF     | :x:                | :x:                |
+| [Assembleia Legislativa do Tocantins][alto]           | PDF     | :heavy_check_mark: | :x:                |
+
+[alpa]: http://www.al.ap.gov.br/transparencia/index.php?pg=ceap
+[alba]: http://www.al.ba.gov.br/deputados/Prestacao-de-Contas.php
+[alce]: https://www.al.ce.gov.br/index.php/transparencia/verba-de-desempenho-parlamentar
+[aleam]: http://www.ale.am.gov.br/tipos-publicacoes/prestacao-contas/
+[cldf]: http://www.cl.df.gov.br/web/guest/*a-partir-de-abril-de-2012
+[ales]: http://www.al.es.gov.br/sptl_04/frmConsultaCotas.aspx
+[algo]: https://portal.al.go.leg.br/transparencia/prestacaocontas/diarias
+[alms]: http://www.transparencia.al.ms.gov.br/pages/index.php/consultaceap
+[alepi]: http://ccheque.hospedagemdesites.ws/transparencia/portaltransparencia.php?idMenu=31
+[alrn]: http://transparencia.al.rn.leg.br/transparencia/verbas_ressarc.html
+[aleppe]: http://www.alep.pr.gov.br/transparencia/fiscalize/verbas-de-ressarcimento/
+[alrs]: http://ww1.al.rs.gov.br/adaovillaverde/Transpar%C3%AAncia/Gastos.aspx
+[alro]: http://www.transparencia.al.ro.leg.br/VerbaIndenizatoria/
+[alse]: http://www.al.se.gov.br/ressarcimento-dos-deputados/
+[alto]: http://www.al.to.leg.br/transparencia/verbaIndenizatoria
