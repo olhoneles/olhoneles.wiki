@@ -1,3 +1,7 @@
+# Casas legislativas
+
+## Assembleias
+
 | Casa legislativa                                      | Formato | Fornecedor         | Já temos o coletor |
 | ----------------------------------------------------- | ------- | ------------------ | ------------------ |
 | Assembleia Legislativa do Acre                        |         |                    | :x:                |
@@ -44,3 +48,44 @@
 [alsp]: https://www.al.sp.gov.br/deputados/prestacao-de-contas/
 [alse]: http://www.al.se.gov.br/ressarcimento-dos-deputados/
 [alto]: http://www.al.to.leg.br/transparencia/verbaIndenizatoria
+
+## Câmara Municipais
+
+| Casa legislativa                                | Formato | Fornecedor         | Já temos o coletor |
+| ----------------------------------------------- | ------- | ------------------ | ------------------ |
+| Câmara Municipal de Araraquara                  |         |                    | :x:                |
+| Câmara Municipal de Belo Horizonte              |         | :heavy_check_mark: | :heavy_check_mark: |
+| Câmara Municipal de Blumenau                    |         |                    | :x:                |
+| Câmara Municipal de Caetité                     |         |                    | :x:                |
+| Câmara Municipal de São José dos Campos         |         |                    | :x:                |
+| Câmara Municipal de São Paulo do Potengi        |         |                    | :x:                |
+| Câmara Municipal de Campinas                    |         |                    | :x:                |
+| Câmara Municipal de Campo Grande                |         |                    | :x:                |
+| Câmara Municipal de Cuiabá                      |         |                    | :x:                |
+| Câmara Municipal de Dourados                    |         |                    | :x:                |
+| Câmara Municipal de Fortaleza                   |         |                    | :x:                |
+| Câmara Municipal de Fundão (Espírito Santo)     |         |                    | :x:                |
+| Câmara Municipal de Goiânia                     |         |                    | :x:                |
+| Câmara Municipal de Itacoatiara                 |         |                    | :x:                |
+| Câmara Municipal de Jacareí                     |         |                    | :x:                |
+| Câmara Municipal de Manaus                      |         |                    | :x:                |
+| Câmara Municipal de Natal                       |         |                    | :x:                |
+| Câmara Municipal de Niterói                     |         |                    | :x:                |
+| Câmara Municipal de Nova Iguaçu                 |         |                    | :x:                |
+| Câmara Municipal de Palmácia                    |         |                    | :x:                |
+| Câmara Municipal de Porto Alegre                |         |                    | :x:                |
+| [Câmara Municipal do Recife][cm-recife]         | XLS     | :x:                | :x:                |
+| Câmara Municipal do Rio de Janeiro              |         |                    | :x:                |
+| Câmara Municipal de Salvador                    |         |                    | :x:                |
+| Câmara Municipal de Santa Maria                 |         |                    | :x:                |
+| Câmara Municipal de Santo Ângelo                |         |                    | :x:                |
+| Câmara Municipal de Santos                      |         |                    | :x:                |
+| Câmara Municipal de São Carlos                  |         |                    | :x:                |
+| Câmara Municipal de São Mateus (Espírito Santo) |         |                    | :x:                |
+| Câmara Municipal de São Paulo                   |         | :heavy_check_mark: | :heavy_check_mark: |
+| Câmara Municipal de São Vicente                 |         |                    | :x:                |
+| Câmara Municipal de Sorocaba                    |         |                    | :x:                |
+| Câmara Municipal de Traipu                      |         |                    | :x:                |
+| Câmara Municipal de Vitória                     |         |                    | :x:                |
+
+[cm-recife]: http://www.recife.pe.leg.br/portal-da-transparencia/verba-indenizatoria-1
